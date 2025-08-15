@@ -1,0 +1,63 @@
+<Defs>
+    <MusicExpanded.ThemeDef>
+        <defName>ME_KOTORII</defName>
+        <label>Music Expanded: Star Wars: Knights of the Old Republic II: The Sith Lords</label>
+		<iconPath>UI/Icons/KOTORII</iconPath>
+        <description>Contains Tracks Knights of the Old Republic II: The Sith Lords and includes battle tracks and a few event tracks, don't trust your colonists that consistently monologue about the morality of the universe while also chastising your for helping others even though you're a former warcriminal and she is a barely disguised Sith Lord.</description>
+		<tracks>				
+			<li>ME_KOTORII_Aboard_the_Ebon_Hawk</li>
+			<li>ME_KOTORII_B4D4</li>
+			<li>ME_KOTORII_Citadel_Station</li>
+			<li>ME_KOTORII_Czerka_Site</li>
+			<li>ME_KOTORII_Dantooine</li>
+			<li>ME_KOTORII_Darth_Nihilus</li>
+			<li>ME_KOTORII_Darth_Traya</li>
+			<li>ME_KOTORII_Dxun_Jungle_Landing</li>
+			<li>ME_KOTORII_Ebon_Hawk_Adrift</li>
+			<li>ME_KOTORII_Facing_Darth_Sion</li>
+			
+			<li>ME_KOTORII_Gotos_Yacht</li>
+			<li>ME_KOTORII_Into_the_Past</li>
+			<li>ME_KOTORII_Iziz_Cantina</li>
+			<li>ME_KOTORII_Jedi_Enclave_Sublevel</li>
+			<li>ME_KOTORII_JekJek_Tarr_Tunnels</li>
+			<li>ME_KOTORII_JekJek_Tarr</li>
+			<li>ME_KOTORII_Korriban</li>
+			<li>ME_KOTORII_Kreia_and_the_Dark_Side</li>
+			<li>ME_KOTORII_Kreia</li>
+			<li>ME_KOTORII_Malachor_V</li>
+			
+			<li>ME_KOTORII_Mandalorian_Ruins</li>
+			<li>ME_KOTORII_Military_Base</li>
+			<li>ME_KOTORII_Peragus_Fuel_Depot</li>
+			<li>ME_KOTORII_Peragus_Mining_Facility</li>
+			<li>ME_KOTORII_Polar_Plateau</li>
+			<li>ME_KOTORII_Rebuilt_Jedi_Enclave</li>
+			<li>ME_KOTORII_Red_Eclipse</li>
+			<li>ME_KOTORII_Stealing_the_Shuttle</li>
+			<li>ME_KOTORII_Telos_Restoration_Zone</li>
+			<li>ME_KOTORII_Telosian_Underground_Base</li>
+			
+			<li>ME_KOTORII_The_City_of_Iziz</li>
+			<li>ME_KOTORII_The_Royal_Palace</li>
+			<li>ME_KOTORII_The_Secret_Academy</li>
+			<li>ME_KOTORII_The_Sith_Academy</li>			
+			<li>ME_KOTORII_The_Sith_Tomb</li>
+			<li>ME_KOTORII_The_Temple_of_Freedon_Nadd</li>
+			<li>ME_KOTORII_Through_the_Tunnels</li>
+			<li>ME_KOTORII_Trayus_Crescent</li>
+			<li>ME_KOTORII_Valley_of_the_Dark_Lords</li>
+			
+			<li>ME_KOTORII_Battle_on_the_Droid_Ship</li>
+			<li>ME_KOTORII_Battle_on_the_Ebon_Hawk</li>			
+			<li>ME_KOTORII_Civil_War</li>
+			<li>ME_KOTORII_Confronting_Loppak_Slusk</li>
+			<li>ME_KOTORII_Mandalorian_Honor</li>			
+			<li>ME_KOTORII_Onderon_Battle</li>
+			<li>ME_KOTORII_The_Final_Battle</li>
+			
+			<li>ME_KOTORII_The_Sith_Lords</li>
+			<li>ME_KOTORII_End_Credits</li>			
+		</tracks>
+    </MusicExpanded.ThemeDef>
+</Defs>

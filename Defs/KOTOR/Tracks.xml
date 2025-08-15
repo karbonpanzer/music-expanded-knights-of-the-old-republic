@@ -1,0 +1,251 @@
+<Defs>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Aboard the Starforge</label>
+		<defName>ME_KOTOR_Aboard_the_Starforge</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Aboard the Starforge</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Ahto City</label>
+		<defName>ME_KOTOR_Ahto_City</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Ahto City</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Ancient Ruins</label>
+		<defName>ME_KOTOR_Ancient_Ruins</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Ancient Ruins</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Apartments</label>
+		<defName>ME_KOTOR_Apartments</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Apartments</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Arrival at Dantooine</label>
+		<defName>ME_KOTOR_Arrival_at_Dantooine</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Arrival at Dantooine</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Bastila Shan</label>
+		<defName>ME_KOTOR_Bastila_Shan</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Bastila Shan</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Captured by the Leviathan</label>
+		<defName>ME_KOTOR_Captured_by_the_Leviathan</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Captured by the Leviathan</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Czerka Corporation</label>
+		<defName>ME_KOTOR_Czerka_Corporation</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Czerka Corporation</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Dantooine Outback</label>
+		<defName>ME_KOTOR_Dantooine_Outback</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Dantooine Outback</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Darth Malak</label>
+		<defName>ME_KOTOR_Darth_Malak</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Darth Malak</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Hrakert Station</label>
+		<defName>ME_KOTOR_Hrakert_Station</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Hrakert Station</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Inside the Sith Base</label>
+		<defName>ME_KOTOR_Inside_the_Sith_Base</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Inside the Sith Base</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Javyar's Cantina</label>
+		<defName>ME_KOTOR_Javyars_Cantina</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Javyar's Cantina</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Kashyyyk</label>
+		<defName>ME_KOTOR_Kashyyyk</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Kashyyyk</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Kinrath Cave</label>
+		<defName>ME_KOTOR_Kinrath_Cave</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Kinrath Cave</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Korriban Sith Academy</label>
+		<defName>ME_KOTOR_Korriban_Sith_Academy</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Korriban Sith Academy</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Last Chance</label>
+		<defName>ME_KOTOR_Last_Chance</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Last Chance</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Pazaak</label>
+		<defName>ME_KOTOR_Pazaak</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Pazaak</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Taris Lower City</label>
+		<defName>ME_KOTOR_Taris_Lower_City</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Taris Lower City</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Taris Sewers</label>
+		<defName>ME_KOTOR_Taris_Sewers</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Taris Sewers</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Taris Upper City</label>
+		<defName>ME_KOTOR_Taris_Upper_City</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Taris Upper City</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Tatooine Dune Sea</label>
+		<defName>ME_KOTOR_Tatooine_Dune_Sea</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Tatooine Dune Sea</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Tatooine</label>
+		<defName>ME_KOTOR_Tatooine</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Tatooine</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Black Vulkars</label>
+		<defName>ME_KOTOR_The_Black_Vulkars</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Black Vulkars</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Jedi Academy</label>
+		<defName>ME_KOTOR_The_Jedi_Academy</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Jedi Academy</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Leviathan</label>
+		<defName>ME_KOTOR_The_Leviathan</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Leviathan</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Shadowlands</label>
+		<defName>ME_KOTOR_The_Shadowlands</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Shadowlands</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Sith</label>
+		<defName>ME_KOTOR_The_Sith</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Sith</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Temple</label>
+		<defName>ME_KOTOR_The_Temple</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Temple</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Unknown World</label>
+		<defName>ME_KOTOR_The_Unknown_World</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Unknown World</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Tusken Enclave</label>
+		<defName>ME_KOTOR_Tusken_Enclave</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Tusken Enclave</clipPath>
+	</MusicExpanded.TrackDef>	
+
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Desert Wraid Attack</label>
+		<defName>ME_KOTOR_Desert_Wraid_Attack</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Desert Wraid Attack</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Rancor Battle</label>
+		<defName>ME_KOTOR_Rancor_Battle</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Rancor Battle</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Sand People Ambush</label>
+		<defName>ME_KOTOR_Sand_People_Ambush</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Sand People Ambush</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Sith Guard Encounter</label>
+		<defName>ME_KOTOR_Sith_Guard_Encounter</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Sith Guard Encounter</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Battle at Davik's Estate</label>
+		<defName>ME_KOTOR_Battle_at_Daviks_Estate</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Battle at Davik's Estate</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>	
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Guard Droids</label>
+		<defName>ME_KOTOR_Guard_Droids</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Guard Droids</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Mandalorian Battle</label>
+		<defName>ME_KOTOR_Mandalorian_Battle</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Mandalorian Battle</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Rakghoul Attack</label>
+		<defName>ME_KOTOR_Rakghoul_Attack</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Rakghoul Attack</clipPath>
+        <cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Uthar Wynn's Trials</label>
+		<defName>ME_KOTOR_Uthar_Wynns_Trials</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Uthar Wynn's Trials</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>		
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Ahto Sith Battle</label>
+		<defName>ME_KOTOR_Ahto_Sith_Battle</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Ahto Sith Battle</clipPath>
+        <cue>BattleLarge</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Anchorhead Street Fight</label>
+		<defName>ME_KOTOR_Anchorhead_Street_Fight</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Anchorhead Street Fight</clipPath>
+        <cue>BattleLarge</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Confronting Darth Bandon</label>
+		<defName>ME_KOTOR_Confronting_Darth_Bandon</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Confronting Darth Bandon</clipPath>
+        <cue>BattleLarge</cue>		
+	</MusicExpanded.TrackDef>
+		<MusicExpanded.TrackDef>
+		<label>KOTOR- The Last Confrontation</label>
+		<defName>ME_KOTOR_The_Last_Confrontation</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Last Confrontation</clipPath>
+        <cue>BattleLegendary</cue>		
+	</MusicExpanded.TrackDef>
+	
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- The Old Republic</label>
+		<defName>ME_KOTOR_The_Old_Republic</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- The Old Republic</clipPath>
+        <cue>MainMenu</cue>
+    </MusicExpanded.TrackDef>	
+	<MusicExpanded.TrackDef>
+		<label>KOTOR- Finale</label>
+		<defName>ME_KOTOR_Finale</defName>
+		<clipPath>MusicExpanded/KOTOR/KOTOR- Finale</clipPath>
+        <cue>Credits</cue>
+    </MusicExpanded.TrackDef>	
+</Defs>

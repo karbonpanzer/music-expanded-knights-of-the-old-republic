@@ -1,0 +1,60 @@
+<Defs>
+    <MusicExpanded.ThemeDef>
+        <defName>ME_KOTOR</defName>
+        <label>Music Expanded: Star Wars: Knights of the Old Republic</label>
+		<iconPath>UI/Icons/KOTOR</iconPath>
+        <description>Contains Tracks Knights of the Old Republic and includes battle tracks and a few event tracks, however when one of your colonists betrays you, take off more than their jaw.</description>
+		<tracks>				
+			<li>ME_KOTOR_Aboard_the_Starforge</li>
+			<li>ME_KOTOR_Ahto_City</li>
+			<li>ME_KOTOR_Ancient_Ruins</li>
+			<li>ME_KOTOR_Apartments</li>
+			<li>ME_KOTOR_Arrival_at_Dantooine</li>
+			<li>ME_KOTOR_Bastila_Shan</li>
+			<li>ME_KOTOR_Captured_by_the_Leviathan</li>
+			<li>ME_KOTOR_Czerka_Corporation</li>
+			<li>ME_KOTOR_Dantooine_Outback</li>
+			<li>ME_KOTOR_Darth_Malak</li>
+			
+			<li>ME_KOTOR_Hrakert_Station</li>
+			<li>ME_KOTOR_Inside_the_Sith_Base</li>
+			<li>ME_KOTOR_Javyars_Cantina</li>			
+			<li>ME_KOTOR_Kashyyyk</li>
+			<li>ME_KOTOR_Kinrath_Cave</li>
+			<li>ME_KOTOR_Korriban_Sith_Academy</li>
+			<li>ME_KOTOR_Last_Chance</li>
+			<li>ME_KOTOR_Pazaak</li>
+			<li>ME_KOTOR_Taris_Lower_City</li>
+			<li>ME_KOTOR_Taris_Sewers</li>
+			
+			<li>ME_KOTOR_Taris_Upper_City</li>
+			<li>ME_KOTOR_Tatooine_Dune_Sea</li>
+			<li>ME_KOTOR_Tatooine</li>
+			<li>ME_KOTOR_The_Black_Vulkars</li>
+			<li>ME_KOTOR_The_Jedi_Academy</li>
+			<li>ME_KOTOR_The_Leviathan</li>
+			<li>ME_KOTOR_The_Shadowlands</li>
+			<li>ME_KOTOR_The_Sith</li>
+			<li>ME_KOTOR_The_Temple</li>
+			<li>ME_KOTOR_The_Unknown_World</li>
+			<li>ME_KOTOR_Tusken_Enclave</li>
+			
+			<li>ME_KOTOR_Ahto_Sith_Battle</li>
+			<li>ME_KOTOR_Anchorhead_Street_Fight</li>
+			<li>ME_KOTOR_Battle_at_Daviks_Estate</li>			
+			<li>ME_KOTOR_Confronting_Darth_Bandon</li>
+			<li>ME_KOTOR_Desert_Wraid_Attack</li>		
+			<li>ME_KOTOR_Guard_Droids</li>
+			<li>ME_KOTOR_Mandalorian_Battle</li>
+			<li>ME_KOTOR_Rakghoul_Attack</li>
+			<li>ME_KOTOR_Rancor_Battle</li>
+			<li>ME_KOTOR_Sand_People_Ambush</li>
+			<li>ME_KOTOR_Sith_Guard_Encounter</li>
+			<li>ME_KOTOR_The_Last_Confrontation</li>
+			<li>ME_KOTOR_Uthar_Wynns_Trials</li>			
+			
+			<li>ME_KOTOR_The_Old_Republic</li>
+			<li>ME_KOTOR_Finale</li>			
+		</tracks>
+    </MusicExpanded.ThemeDef>
+</Defs>

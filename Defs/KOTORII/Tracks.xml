@@ -1,0 +1,256 @@
+<Defs>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Aboard the Ebon Hawk</label>
+		<defName>ME_KOTORII_Aboard_the_Ebon_Hawk</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Aboard the Ebon Hawk</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- B-4D4</label>
+		<defName>ME_KOTORII_B4D4</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- B-4D4</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Citadel Station</label>
+		<defName>ME_KOTORII_Citadel_Station</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Citadel Station</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Czerka Site</label>
+		<defName>ME_KOTORII_Czerka_Site</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Czerka Site</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Dantooine</label>
+		<defName>ME_KOTORII_Dantooine</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Dantooine</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Darth Nihilus</label>
+		<defName>ME_KOTORII_Darth_Nihilus</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Darth Nihilus</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Darth Traya</label>
+		<defName>ME_KOTORII_Darth_Traya</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Darth Traya</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Dxun Jungle Landing</label>
+		<defName>ME_KOTORII_Dxun_Jungle_Landing</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Dxun Jungle Landing</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Ebon Hawk Adrift</label>
+		<defName>ME_KOTORII_Ebon_Hawk_Adrift</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Ebon Hawk Adrift</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Facing Darth Sion</label>
+		<defName>ME_KOTORII_Facing_Darth_Sion</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Facing Darth Sion</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Goto's Yacht</label>
+		<defName>ME_KOTORII_Gotos_Yacht</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Goto's Yacht</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Into the Past</label>
+		<defName>ME_KOTORII_Into_the_Past</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Into the Past</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Iziz Cantina</label>
+		<defName>ME_KOTORII_Iziz_Cantina</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Iziz Cantina</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Jedi Enclave Sublevel</label>
+		<defName>ME_KOTORII_Jedi_Enclave_Sublevel</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Jedi Enclave Sublevel</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Jek'Jek Tarr Tunnels</label>
+		<defName>ME_KOTORII_JekJek_Tarr_Tunnels</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Jek'Jek Tarr Tunnels</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Jek'Jek Tarr</label>
+		<defName>ME_KOTORII_JekJek_Tarr</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Jek'Jek Tarr</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Korriban</label>
+		<defName>ME_KOTORII_Korriban</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Korriban</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Kreia and the Dark Side</label>
+		<defName>ME_KOTORII_Kreia_and_the_Dark_Side</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Kreia and the Dark Side</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Kreia</label>
+		<defName>ME_KOTORII_Kreia</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Kreia</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Malachor V</label>
+		<defName>ME_KOTORII_Malachor_V</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Malachor V</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Mandalorian Ruins</label>
+		<defName>ME_KOTORII_Mandalorian_Ruins</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Mandalorian Ruins</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Military Base</label>
+		<defName>ME_KOTORII_Military_Base</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Military Base</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Peragus Fuel Depot</label>
+		<defName>ME_KOTORII_Peragus_Fuel_Depot</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Peragus Fuel Depot</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Peragus Mining Facility</label>
+		<defName>ME_KOTORII_Peragus_Mining_Facility</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Peragus Mining Facility</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Polar Plateau</label>
+		<defName>ME_KOTORII_Polar_Plateau</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Polar Plateau</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Rebuilt Jedi Enclave</label>
+		<defName>ME_KOTORII_Rebuilt_Jedi_Enclave</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Rebuilt Jedi Enclave</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Red Eclipse</label>
+		<defName>ME_KOTORII_Red_Eclipse</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Red Eclipse</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Stealing the Shuttle</label>
+		<defName>ME_KOTORII_Stealing_the_Shuttle</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Stealing the Shuttle</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Telos Restoration Zone</label>
+		<defName>ME_KOTORII_Telos_Restoration_Zone</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Telos Restoration Zone</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Telosian Underground Base</label>
+		<defName>ME_KOTORII_Telosian_Underground_Base</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Telosian Underground Base</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The City of Iziz</label>
+		<defName>ME_KOTORII_The_City_of_Iziz</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The City of Iziz</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Royal Palace</label>
+		<defName>ME_KOTORII_The_Royal_Palace</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Royal Palace</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Secret Academy</label>
+		<defName>ME_KOTORII_The_Secret_Academy</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Secret Academy</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Sith Academy</label>
+		<defName>ME_KOTORII_The_Sith_Academy</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Sith Academy</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Sith Tomb</label>
+		<defName>ME_KOTORII_The_Sith_Tomb</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Sith Tomb</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Temple of Freedon Nadd</label>
+		<defName>ME_KOTORII_The_Temple_of_Freedon_Nadd</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Temple of Freedon Nadd</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Trhough the Tunnels</label>
+		<defName>ME_KOTORII_Through_the_Tunnels</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Through the Tunnels</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Trayus Crescent</label>
+		<defName>ME_KOTORII_Trayus_Crescent</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Trayus Crescent</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Valley of the Dark Lords</label>
+		<defName>ME_KOTORII_Valley_of_the_Dark_Lords</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Valley of the Dark Lords</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Civil War</label>
+		<defName>ME_KOTORII_Civil_War</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Civil War</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>		
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Mandalorian Honor</label>
+		<defName>ME_KOTORII_Mandalorian_Honor</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Mandalorian Honor</clipPath>
+        <cue>BattleSmall</cue>		
+	</MusicExpanded.TrackDef>	
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Onderon Battle</label>
+		<defName>ME_KOTORII_Onderon_Battle</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Onderon Battle</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Battle on the Ebon Hawk</label>
+		<defName>ME_KOTORII_Battle_on_the_Ebon_Hawk</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Battle on the Ebon Hawk</clipPath>
+        <cue>BattleMedium</cue>		
+	</MusicExpanded.TrackDef>	
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Battle on the Droid Ship</label>
+		<defName>ME_KOTORII_Battle_on_the_Droid_Ship</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Battle on the Droid Ship</clipPath>
+        <cue>BattleLarge</cue>		
+	</MusicExpanded.TrackDef>	
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- Confronting Loppak Slusk</label>
+		<defName>ME_KOTORII_Confronting_Loppak_Slusk</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- Confronting Loppak Slusk</clipPath>
+        <cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>		
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Final Battle</label>
+		<defName>ME_KOTORII_The_Final_Battle</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Final Battle</clipPath>
+        <cue>BattleLegendary</cue>		
+	</MusicExpanded.TrackDef>		
+
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- The Sith Lords</label>
+		<defName>ME_KOTORII_The_Sith_Lords</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- The Sith Lords</clipPath>
+        <cue>MainMenu</cue>
+    </MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>KOTORII- End Credits</label>
+		<defName>ME_KOTORII_End_Credits</defName>
+		<clipPath>MusicExpanded/KOTORII/KOTORII- End Credits</clipPath>
+        <cue>Credits</cue>
+    </MusicExpanded.TrackDef>	
+</Defs>
